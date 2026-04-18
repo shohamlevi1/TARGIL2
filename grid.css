@@ -1,0 +1,16 @@
+/* grid.css */
+
+/* דוגמה: סידור התפריט כגריד */
+nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+/* דוגמה: סידור רשימת השירותים ב-services.html */
+ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* שתי עמודות */
+    gap: 20px;
+    list-style: none;
+}
